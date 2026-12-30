@@ -1371,7 +1371,7 @@
   font-family: 'DilleniaUPC','Times New Roman', serif;
   font-weight: 400;
   letter-spacing: 0;
-  font-size: calc((var(--fs) + 1.6) * 1cqi);   /* ✅ ขยายเพิ่ม 0.6 (ปรับได้ 0.4-0.8) */
+  font-size: calc((var(--fs) + 0.4) * 1cqi);   /* ✅ ขยายเพิ่ม 0.6 (ปรับได้ 0.4-0.8) */
 }
 
 /* =========================================
@@ -1404,7 +1404,7 @@
 /* ===== กรอบรูปในบัตร ===== */
 .card-photo-box {
   position: absolute;
-  left: 76.65%;
+  left: 76.8%;
   top: 47.65%;
   width: 20.5%;
   height: 39.8%;
@@ -1413,7 +1413,10 @@
   background-repeat: no-repeat;
   z-index: 4;
   pointer-events: none;
-  display: none;
+  display: none;border-radius: 2px;          /* ✅ มุมมนเล็กน้อยเหมือนบัตรจริง */
+  overflow: hidden;            /* ✅ กันรูปทะลุกรอบ */
+  font-size: 0;          /* ✅ เพิ่ม - ซ่อนคำว่า cardPhoto */
+  color: transparent;    /* ✅ เพิ่ม */
 
 }
 .card-photo-box.show { display: block; }
@@ -1422,7 +1425,7 @@
 .card-render .cr.cr-laserid {
   --fs: 2.32;
   left: 76.8%;
-  top: 88.0%;
+  top: 87.5%;
   color: #111;
   font-weight: 600;
   letter-spacing: 0.2px;
@@ -1493,8 +1496,7 @@
 /* ✅ โหลดฟอนต์ Dillenia UPC */
     @font-face {
       font-family: 'DilleniaUPC';
-      src: url('DilleniaUPC.woff2') format('woff2'),
-       url('DilleniaUPC.ttf') format('truetype');
+      src: url('DilleniaUPC.ttf') format('truetype');
       font-weight: 400;
       font-style: normal;
       font-display: swap;
