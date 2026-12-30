@@ -1371,30 +1371,31 @@
   font-family: 'DilleniaUPC','Times New Roman', serif;
   font-weight: 400;
   letter-spacing: 0;
-  font-size: calc((var(--fs) + 1.6) * 1cqi);   /* ✅ ขยายเพิ่ม 0.6 (ปรับได้ 0.4-0.8) */
+  font-size: calc((var(--fs) + 0.4) * 1cqi);   /* ✅ ขยายเพิ่ม 0.6 (ปรับได้ 0.4-0.8) */
 }
 
 /* =========================================
    🌟 พิกัดวัดจาก card-bg.webp โดยตรง
    ========================================= */
-.card-render .cr.cr-idnum     { --fs: 5.1; left: 42.8%; top: 13.2%; color: #111;
-  font-family: 'DilleniaUPC', 'Sarabun', sans-serif;  /* ✅ เพิ่ม */ 
-  font-weight: 400;                        /* ✅ หนาขึ้น */}
-.card-render .cr.cr-thname    { --fs: 4.1; left: 32.0%; top: 23.8%; color: #111; }
-.card-render .cr.cr-enfirst   { --fs: 3.2; left: 42.2%; top: 34.4%; color: #1e2a78; }
-.card-render .cr.cr-enlast    { --fs: 3.2; left: 46.8%; top: 39.58%; color: #1e2a78; }
-.card-render .cr.cr-dob-th    { --fs: 5.1; left: 45.8%; top: 48.1%; color: #111;
-  font-family: 'DilleniaUPC', 'Sarabun', sans-serif;  font-weight: 400;   }
-.card-render .cr.cr-dob-en    { --fs: 3.0; left: 51.5%; top: 54.6%; color: #1e2a78; }
-.card-render .cr.cr-address   { --fs: 5.2; left: 19.5%; top: 64.6%; color: #111; white-space: normal; width: 58%; line-height: 0.72; 
-  font-family: 'DilleniaUPC', 'Sarabun', sans-serif;  font-weight: 400; }
+.card-render .cr.cr-idnum     { --fs: 3.8; left: 42.8%; top: 13.7%; color: #111;
+  font-family: 'DilleniaUPC', 'Sarabun', sans-serif; font-weight: 400; } /*แก้ฟ้อน*/
+.card-render .cr.cr-thname    { --fs: 5.1; left: 32.0%; top: 22.35%; color: #111; font-family: 'DilleniaUPC', 'Sarabun', sans-serif; font-weight: 400; } /*แก้ฟ้อน*/
+.card-render .cr.cr-enfirst   { --fs: 3.2; left: 42.2%; top: 34.9%; color: #1e2a78;   font-family: 'DilleniaUPC', 'Sarabun', sans-serif; font-weight: 400;}
+.card-render .cr.cr-enlast    { --fs: 3.2; left: 46.8%; top: 40.0%; color: #1e2a78;  font-family: 'DilleniaUPC', 'Sarabun', sans-serif; font-weight: 400; }
+.card-render .cr.cr-dob-th    { --fs: 3.4; left: 45.8%; top: 49.0%; color: #111;
+    font-family: 'DilleniaUPC', 'Sarabun', sans-serif; font-weight: 400;  }/*แก้ฟ้อน*/
+.card-render .cr.cr-dob-en    { --fs: 3.0; left: 51.5%; top: 55.1%; color: #1e2a78;   font-family: 'DilleniaUPC', 'Sarabun', sans-serif; font-weight: 400;}
+.card-render .cr.cr-address   { --fs: 3.0; left: 19.5%; top: 64.6%; color: #111; white-space: normal; width: 58%; line-height: 1.22; 
+  font-family: 'DilleniaUPC', 'Sarabun', sans-serif; font-weight: 400; }
 
-.card-render .cr.cr-issue-th  { --fs: 4.25; left: 12.0%; top: 78.0%; color: #111;
-  font-family: 'DilleniaUPC', 'Sarabun', sans-serif;  font-weight: 400; }
-.card-render .cr.cr-issue-en  { --fs: 2.5; left: 12.0%; top: 88.6%; color: #1e2a78; }
-.card-render .cr.cr-expiry-th { --fs: 4.25; left: 55.0%; top: 78.0%; color: #111;
-  font-family: 'DilleniaUPC', 'Sarabun', sans-serif;  font-weight: 400;  }
-.card-render .cr.cr-expiry-en { --fs: 2.5; left: 55.0%; top: 88.6%; color: #1e2a78; }
+.card-render .cr.cr-issue-th  { --fs: 2.5; left: 12.0%; top: 79.0%; color: #111;
+    font-family: 'DilleniaUPC', 'Sarabun', sans-serif; font-weight: 400;}
+.card-render .cr.cr-issue-en  { --fs: 2.2; left: 12.0%; top: 89.6%; color: #1e2a78;
+    font-family: 'DilleniaUPC', 'Sarabun', sans-serif; font-weight: 400;}
+.card-render .cr.cr-expiry-th { --fs: 2.5; left: 55.0%; top: 79.0%; color: #111;
+  font-family: 'DilleniaUPC', 'Sarabun', sans-serif; font-weight: 400;  }
+.card-render .cr.cr-expiry-en { --fs: 2.2; left: 55.0%; top: 89.6%; color: #1e2a78;
+    font-family: 'DilleniaUPC', 'Sarabun', sans-serif; font-weight: 400;}  
 
 /* ===== กรอบรูปในบัตร ===== */
 .card-photo-box {
@@ -1491,8 +1492,7 @@
 /* ✅ โหลดฟอนต์ Dillenia UPC */
     @font-face {
       font-family: 'DilleniaUPC';
-      src: url('DilleniaUPC.woff2') format('woff2'),
-       url('DilleniaUPC.ttf') format('truetype');
+      src: url('DilleniaUPC.ttf') format('truetype');
       font-weight: 400;
       font-style: normal;
       font-display: swap;
